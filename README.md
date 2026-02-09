@@ -1,4 +1,7 @@
-Project Overview: Banking Management System
+# Java Banking System (OOP Project)
+
+Project Overview:
+Banking Management System
 This project is a console-based backend simulation designed to mirror real-world banking operations. It serves as a practical application of Object-Oriented Programming (OOP) in Java, moving beyond simple syntax to solve complex logical problems.
 
 By focusing on the backend, this system ensures that data remains secure, accounts are managed accurately, and transactions are logged with full transparency.
