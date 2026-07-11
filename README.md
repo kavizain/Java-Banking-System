@@ -47,7 +47,7 @@ Activity Tracking: A comprehensive transaction history that allows users to revi
 Deployment and Execution
 The project is designed to run in any standard Java environment.
 
-Clone the Source: git clone https://github.com/kavi_zain/BankingSystem.git
+Clone the Source: https://github.com/kavizain/Java-Banking-System.git
 
 Environment Setup: Open the repository in your preferred IDE (VS Code, IntelliJ, or Eclipse).
 
